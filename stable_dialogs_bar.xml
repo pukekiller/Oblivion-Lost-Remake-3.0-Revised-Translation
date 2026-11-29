@@ -1309,10 +1309,10 @@
             <text>Find a USP pistol.</text>
         </string>
         <string id="text_olr_petr_one_vert">
-            <text>Listen, I got an order from one of our veterans for a USP. Can you get it? (start here for your second session on 11/29/26 and don't forget to remove this when you start)</text>
+            <text>Listen, I got an order from one of our veterans for a USP. Can you get it?</text>
         </string>
         <string id="desc_olr_petr_one_vert">
-            <text>Find a USP pistol for Duty's dealer.</text>
+            <text>Find a USP pistol for Duty's dealer.  (start here for your first session on 11/29/26 and don't forget to remove this when you start)</text>
         </string>
 
 
