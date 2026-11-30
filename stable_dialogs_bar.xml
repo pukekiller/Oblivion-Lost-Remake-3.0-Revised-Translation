@@ -1312,12 +1312,12 @@
             <text>Listen, I got an order from one of our veterans for a USP. Can you get it?</text>
         </string>
         <string id="desc_olr_petr_one_vert">
-            <text>Find a USP pistol for Duty's dealer.  (start here for your first session on 11/29/26 and don't forget to remove this when you start)</text>
+            <text>Find a USP pistol for Duty's dealer.</text>
         </string>
 
 
         <string id="olr_kill_krovo_quest_vtor">
-            <text>Kill the bloodsuckers</text>
+            <text>Kill the bloodsuckers  (start here for your second session on 11/30/26 and don't forget to remove this when you start)</text>
         </string>
         <string id="text_olr_kill_krovo_quest_vtor">
             <text>In the Garbage, in the forest east of Duty's outpost, there are bloodsuckers. Apparently they are migrating from the Dark Valley. Destroy them!</text>
