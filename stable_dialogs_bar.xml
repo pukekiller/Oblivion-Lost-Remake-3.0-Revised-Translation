@@ -1323,12 +1323,12 @@
             <text>In the Garbage, there are bloodsuckers in the forest east of Duty's outpost. Apparently they are migrating from the Dark Valley. Destroy them!</text>
         </string>
         <string id="desc_olr_kill_krovo_quest_vtor">
-            <text>Kill the bloodsuckers (start here for your second session on 12/1/26 and don't forget to remove this when you start)</text>
+            <text>Kill the bloodsuckers</text>
         </string>
 
 
         <string id="olr_tri_find_wpns">
-            <text>Find the prototype AK-74.</text>
+            <text>Find the prototype AK-74. (start here for your first session on 12/1/26 and don't forget to remove this when you start)</text>
         </string>
         <string id="text_olr_tri_find_wpns">
             <text>Have you seen the military's strange assault rifles? They say they're prototypes of the new AK-74. It's pretty killer. I got an order for one of these guns. You can get one anywhere you want, but I know only the military has them. If you bring it, I'll give you a new AK-74, but it's serialized.</text>
