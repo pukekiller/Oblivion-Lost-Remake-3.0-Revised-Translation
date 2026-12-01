@@ -1320,10 +1320,10 @@
             <text>Kill the bloodsuckers</text>
         </string>
         <string id="text_olr_kill_krovo_quest_vtor">
-            <text>In the Garbage, there are bloodsuckers in the forest east of Duty's outpost. Apparently they are migrating from the Dark Valley. Destroy them! (start here for your first session on 11/30/26 and don't forget to remove this when you start)</text>
+            <text>In the Garbage, there are bloodsuckers in the forest east of Duty's outpost. Apparently they are migrating from the Dark Valley. Destroy them!</text>
         </string>
         <string id="desc_olr_kill_krovo_quest_vtor">
-            <text>Kill the bloodsuckers</text>
+            <text>Kill the bloodsuckers (start here for your second session on 12/1/26 and don't forget to remove this when you start)</text>
         </string>
 
 
