@@ -1331,10 +1331,10 @@
             <text>Find the prototype AK-74.</text>
         </string>
         <string id="text_olr_tri_find_wpns">
-            <text>Have you seen the military's strange assault rifles? They say they're prototypes of the AK-74. They're pretty killer. I got an order for one of these guns. You can get one anywhere you want, but I know only the military has them. If you bring it, I'll give you a new AK-74, but it's serialized. (start here for your second session on 12/2/26 and don't forget to remove this when you start)</text>
+            <text>Have you seen the military's strange assault rifles? They say they're prototypes of the AK-74. They're pretty killer. I got an order for one of these guns. You can get one anywhere you want, but I know only the military has them. If you bring it, I'll give you a new AK-74, but it's serialized.</text>
         </string>
         <string id="desc_olr_tri_find_wpns">
-            <text>Find a prototype AK-74 for the Snitch.</text>
+            <text>Find a prototype AK-74 for Snitch. (start here for your first session on 12/2/26 and don't forget to remove this when you start)</text>
         </string>
 
 
