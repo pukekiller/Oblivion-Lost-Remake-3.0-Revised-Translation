@@ -1339,10 +1339,10 @@
 
 
         <string id="olr_left_quest_dva">
-            <text>Kill Digger. (start here for your second session on 12/3/26 and don't forget to remove this when you start)</text>
+            <text>Kill Digger.</text>
         </string>
         <string id="text_olr_left_quest_dva">
-            <text>Listen, there's a man on Cordon. A group of them were coming from the Garbage, the group was killed by our men, and he was in charge. In general, I have information that somehow he is the only survivor and is now kind of hanging around the farm. We need to take him out. The sooner the better.</text>
+            <text>Listen, there's a man at the Cordon. A group of stalkers were coming from the Garbage, the group was killed by our men, and he was in charge. In general, I have information that somehow he is the only survivor and is now kind of hanging around the farm. We need to take him out. The sooner the better. (start here for your first session on 12/3/26 and don't forget to remove this when you start)</text>
         </string>
         <string id="desc_olr_left_quest_dva">
             <text>The snitch ordered Digger's murder.</text>
