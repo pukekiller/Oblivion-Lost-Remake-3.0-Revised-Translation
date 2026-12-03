@@ -1334,12 +1334,12 @@
             <text>Have you seen the military's strange assault rifles? They say they're prototypes of the AK-74. They're pretty killer. I got an order for one of these guns. You can get one anywhere you want, but I know only the military has them. If you bring it, I'll give you a new AK-74, but it's serialized.</text>
         </string>
         <string id="desc_olr_tri_find_wpns">
-            <text>Find a prototype AK-74 for Snitch. (start here for your first session on 12/2/26 and don't forget to remove this when you start)</text>
+            <text>Find a prototype AK-74 for Snitch.</text>
         </string>
 
 
         <string id="olr_left_quest_dva">
-            <text>Kill Digger.</text>
+            <text>Kill Digger. (start here for your second session on 12/3/26 and don't forget to remove this when you start)</text>
         </string>
         <string id="text_olr_left_quest_dva">
             <text>Listen, there's a man on Cordon. A group of them were coming from the Garbage, the group was killed by our men, and he was in charge. In general, I have information that somehow he is the only survivor and is now kind of hanging around the farm. We need to take him out. The sooner the better.</text>
