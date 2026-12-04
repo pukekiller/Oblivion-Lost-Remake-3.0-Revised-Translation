@@ -1345,11 +1345,11 @@
             <text>Listen, there's a man at the Cordon. A group of stalkers were coming from the Garbage, the group was killed by our men, and he was in charge. In general, I have information that somehow he is the only survivor and is now kind of hanging around the farm. We need to take him out. The sooner the better.</text>
         </string>
         <string id="desc_olr_left_quest_dva">
-            <text>Snitch ordered Digger's murder. (start here for your second session on 12/4/26 and don't forget to remove this when you start</text>
+            <text>Snitch ordered Digger's murder.</text>
         </string>
 
         <string id="olr_quest_stor_osved">
-            <text>To find the artifact Magnet.</text>
+            <text>Find a Magnet artifact. (start here for your first session on 12/4/26 and don't forget to remove this when you start)</text>
         </string>
         <string id="text_olr_quest_stor_osved">
             <text>Listen, a guy I know asked me to get him the Magnet artifact. Anyway, I need to find it.</text>
