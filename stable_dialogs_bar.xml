@@ -1349,13 +1349,13 @@
         </string>
 
         <string id="olr_quest_stor_osved">
-            <text>Find a Magnet artifact. (start here for your first session on 12/4/26 and don't forget to remove this when you start)</text>
+            <text>Find a Magnet artifact.</text>
         </string>
         <string id="text_olr_quest_stor_osved">
-            <text>Listen, a guy I know asked me to get him the Magnet artifact. Anyway, I need to find it.</text>
+            <text>Listen, a guy I know asked me to get him the Magnet artifact. I need to get one. Can you do it for me?</text>
         </string>
         <string id="desc_olr_quest_stor_osved">
-            <text>Find the artifact Magnet for the Snitch.</text>
+            <text>Find the Magnet artifact for Snitch. (start here for your first session on 12/5/26 and don't forget to remove this when you start)</text>
         </string>
 
 
