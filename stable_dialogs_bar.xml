@@ -1355,7 +1355,7 @@
             <text>Listen, a guy I know asked me to get him the Magnet artifact. I need to get one. Can you do it for me?</text>
         </string>
         <string id="desc_olr_quest_stor_osved">
-            <text>Find the Magnet artifact for Snitch. (start here for your first session on 12/5/26 and don't forget to remove this when you start)</text>
+            <text>Find the Magnet artifact for Snitch.</text>
         </string>
 
 
@@ -1365,7 +1365,7 @@
  <text>Tell me about yourself.</text> 
  </string> 
  <string id="arbar_1"> 
- <text>What can I tell you about myself? I'm just a regular stalker, I go on raids. You see how lucky I was, man! Sometimes I help the Freedomers with supplies or provisions, stuff like that.</text> 
+ <text>What can I tell you about myself? I'm just a regular stalker, I go on raids. Man, you can see how lucky I was! Sometimes I help the Freedomers with supplies or provisions, stuff like that. (start here for your first session on 12/6/26 and don't forget to remove this when you start)</text> 
  </string> 
  <string id="arbar_2"> 
  <text>Freedomers?</text> 
