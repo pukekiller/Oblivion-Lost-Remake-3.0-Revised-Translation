@@ -1365,13 +1365,13 @@
  <text>Tell me about yourself.</text> 
  </string> 
  <string id="arbar_1"> 
- <text>What can I tell you about myself? I'm just a regular stalker, I go on raids. Man, you can see how lucky I was! Sometimes I help the Freedomers with supplies or provisions, stuff like that. (start here for your first session on 12/6/26 and don't forget to remove this when you start)</text> 
+ <text>What can I tell you about myself? I'm just a regular stalker, I go on raids. Man, you can see how lucky I was! Sometimes I help the Freedomers with supplies or provisions, stuff like that.</text> 
  </string> 
  <string id="arbar_2"> 
  <text>Freedomers?</text> 
  </string> 
  <string id="arbar_3"> 
- <text>Yeah, just some dudes, a Duty-type group. They've got a base in an abandoned town. They got snipers on the rooftops, holding down defenses. Especially after the zombies from Yantar come in. They're alright, to be honest.</text> 
+ <text>Yeah, just some dudes, they're another clan of stalkers. They've got a base in an abandoned town. They got snipers on the rooftops, holding down defenses, especially after the zombies from Yantar come in. They're alright, to be honest. (start here for your first session on 12/7/26 and don't forget to remove this when you start)</text> 
  </string>
 
       <string id="iorbar_0"> 
