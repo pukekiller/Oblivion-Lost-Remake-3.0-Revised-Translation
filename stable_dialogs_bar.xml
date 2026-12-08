@@ -1371,14 +1371,14 @@
  <text>Freedomers?</text> 
  </string> 
  <string id="arbar_3"> 
- <text>Yeah, just some dudes, they're another clan of stalkers. They've got a base in an abandoned town. They got snipers on the rooftops, holding down defenses, especially after the zombies from Yantar come in. They're alright, to be honest. (start here for your first session on 12/7/26 and don't forget to remove this when you start)</text> 
+ <text>Yeah, just some dudes, they're another clan of stalkers. They've got a base in an abandoned town. They got snipers on the rooftops, holding down defenses, especially after the zombies from Yantar come in. They're alright, to be honest.</text> 
  </string>
 
       <string id="iorbar_0"> 
  <text>Is that your buddy?</text> 
  </string> 
  <string id="iorbar_1"> 
- <text>Yes... Oh, for fuck's sake! Looks like the raid's been postponed indefinitely. I think that bastard must have gotten out of Rostok! They've got a whole lair there, and no one's going in there, and they're already coming in here!</text> 
+ <text>Yes.. Oh, for fuck's sake! Looks like the raid's been postponed indefinitely. I think that bastard must have gotten out of Rostok! They've got a whole lair there, and no one's going there. They're already coming in here! (start here for your first session on 12/8/26 and don't forget to remove this when you start)</text> 
  </string> 
  <string id="iorbar_2"> 
  <text>So what do you think we should do next?</text> 
