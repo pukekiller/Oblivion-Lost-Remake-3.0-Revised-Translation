@@ -1378,13 +1378,13 @@
  <text>Is that your buddy?</text> 
  </string> 
  <string id="iorbar_1"> 
- <text>Yes.. Oh, for fuck's sake! Looks like the raid's been postponed indefinitely. I think that bastard must have gotten out of Rostok! They've got a whole lair there, and no one's going there. They're already coming in here! (start here for your first session on 12/8/26 and don't forget to remove this when you start)</text> 
+ <text>Yes.. Oh, for fuck's sake! Looks like the raid's been postponed indefinitely. I think that bastard must have gotten out of Rostok! They've got a whole lair there, and no one's going there. They're already coming in here!</text> 
  </string> 
  <string id="iorbar_2"> 
- <text>So what do you think we should do next?</text> 
+ <text>What do you think we should do next?</text> 
  </string> 
  <string id="iorbar_3"> 
- <text>I don't know, stalker. I'll see if I can find someone who's willing to go on a raid. Although, uh. I'll probably be here or in the bar. You know, why don't you go about your business, and then come see me sometime, see if there's anything for you.</text> 
+ <text>I don't know, stalker. I'll see if I can find someone who's willing to go on a raid. Although, uh, I'll probably be here or in the bar. You know, why don't you go about your business, and then come see me sometime, see if there's anything for you later. (start here for your first session on 12/9/26 and don't forget to remove this when you start)</text> 
  </string>
  <string id="iorbar_4"> 
  <text>Alright, I will.</text> 
