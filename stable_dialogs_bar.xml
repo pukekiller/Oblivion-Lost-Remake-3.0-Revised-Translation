@@ -1384,14 +1384,14 @@
  <text>What do you think we should do next?</text> 
  </string> 
  <string id="iorbar_3"> 
- <text>I don't know, stalker. I'll see if I can find someone who's willing to go on a raid. Although, uh, I'll probably be here or in the bar. You know, why don't you go about your business, and then come see me sometime, see if there's anything for you later. (start here for your first session on 12/9/26 and don't forget to remove this when you start)</text> 
+ <text>I don't know, stalker. I'll see if I can find someone who's willing to go on a raid. Although, uh, I'll probably be here or in the bar. You know, why don't you go about your business, and then come see me sometime, see if there's anything for you later.</text> 
  </string>
  <string id="iorbar_4"> 
  <text>Alright, I will.</text> 
  </string>
 
       <string id="serbar_0"> 
- <text>Hey, buddy! Haven't seen you around here before. You must be from the Garbage. Yeah, of course you're from the Garbage. What kind of question is that? You want to make some money?</text> 
+ <text>Hey, buddy! Haven't seen you around here before. You must be from the Garbage, right? Yeah, of course you're from the Garbage. What kind of question is that? You want to make some money? (start here for your first session on 12/10/26 and don't forget to remove this when you start)</text> 
  </string> 
  <string id="serbar_1"> 
  <text>Money's always needed.</text> 
