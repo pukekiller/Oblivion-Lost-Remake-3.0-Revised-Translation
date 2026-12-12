@@ -1397,13 +1397,13 @@
  <text>Money's always needed.</text> 
  </string> 
  <string id="serbar_2"> 
- <text>Anyway, I was going on a raid to Agroprom. Not alone, but with a partner. One of the rookies agreed. Just to carry my backpack for me and swing my bag, you know what I mean. So I sent him to that house over there to rest for the night. I just woke up and he didn't answer. That's weird. Let's go check it out. I don't know what's wrong. I'll give you some blood money if anything is wrong, don't worry!   (start here for your first session on 12/11/26 and don't forget to remove this when you start)</text> 
+ <text>Anyway, I was going on a raid to Agroprom. Not alone, but with a partner. One of the rookies agreed. Just to carry my backpack for me and swing my bag, you know what I mean. So I sent him to that house over there to rest for the night. I just woke up and he didn't answer. That's weird. Let's go check it out. I don't know what's wrong. I'll give you some blood money if anything is wrong, don't worry!</text> 
  </string> 
  <string id="serbar_3"> 
  <text>Let's go check it out.</text> 
  </string>
  <string id="serbar_4"> 
- <text>I can't right now.</text> 
+ <text>I can't right now.  (start here for your first session on 12/12/26 and don't forget to remove this when you start)</text> 
  </string>
 
       <string id="karbar_0"> 
