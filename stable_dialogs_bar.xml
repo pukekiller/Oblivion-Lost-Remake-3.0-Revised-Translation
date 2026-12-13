@@ -1403,14 +1403,14 @@
  <text>Let's go check it out.</text> 
  </string>
  <string id="serbar_4"> 
- <text>I can't right now.  (start here for your first session on 12/12/26 and don't forget to remove this when you start)</text> 
+ <text>I can't right now.</text> 
  </string>
 
       <string id="karbar_0"> 
  <text>Don't you get it? Get out of here, quick!</text> 
  </string> 
  <string id="karbar_1"> 
- <text>Take it easy, what's going on here?</text> 
+ <text>Take it easy, what's going on here? (start here for your first session on 12/13/26 and don't forget to remove this when you start)</text> 
  </string> 
  <string id="karbar_2"> 
  <text>Last warning to you, stalker.</text> 
