@@ -1410,13 +1410,13 @@
  <text>Don't you get it? Get out of here, quick!</text> 
  </string> 
  <string id="karbar_1"> 
- <text>Take it easy, what's going on here? (start here for your first session on 12/13/26 and don't forget to remove this when you start)</text> 
+ <text>Take it easy, what's going on here?</text> 
  </string> 
  <string id="karbar_2"> 
  <text>Last warning to you, stalker.</text> 
  </string> 
  <string id="karbar_3"> 
- <text>Fuck you.</text> 
+ <text>Fuck you.  (start here for your first session on 12/14/26 and don't forget to remove this when you start)</text> 
  </string>
 
 
