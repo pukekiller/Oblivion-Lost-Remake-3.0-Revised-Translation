@@ -1425,13 +1425,13 @@
  <text>What do you want?</text> 
  </string> 
  <string id="narbar_1"> 
- <text>Just passing by. Who's that stalker standing there? He looks like shit. (start here for your first session on 12/15/26 and don't forget to remove this when you start)</text> 
+ <text>Just passing by. Who's that stalker standing there? He looks like shit.</text> 
  </string> 
  <string id="narbar_2"> 
  <text>Oh, they're rookies from the Garbage. They're new to the Zone, not used to the local liquor. But good for them for coming here.</text> 
  </string> 
  <string id="narbar_3"> 
- <text>I see.</text> 
+ <text>I see.  (start here for your first session on 12/16/26 and don't forget to remove this when you start)</text> 
  </string>
 
 
