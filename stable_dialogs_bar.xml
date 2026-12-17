@@ -1431,7 +1431,7 @@
  <text>Oh, they're rookies from the Garbage. They're new to the Zone, not used to the local liquor. But good for them for coming here.</text> 
  </string> 
  <string id="narbar_3"> 
- <text>I see.  (start here for your first session on 12/16/26 and don't forget to remove this when you start)</text> 
+ <text>I see.</text> 
  </string>
 
 
@@ -1446,7 +1446,7 @@
 	    <text>We need to talk.</text>
 	</string>
 	<string id="bar_about_killers_1">
-	    <text>What else you got?</text>
+	    <text>What else you got? (start here for your first session on 12/17/26 and don't forget to remove this when you start)</text>
 	</string>
 	<string id="bar_about_killers_2">
 	    <text>I was attacked on my way out of a lab in Dark Valley by men in blue outfits. I know they're a clan of killers. What do you know about it?</text>
