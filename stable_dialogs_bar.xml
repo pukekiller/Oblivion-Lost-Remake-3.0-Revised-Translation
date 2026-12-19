@@ -1452,14 +1452,14 @@
 	    <text>I was attacked on my way out of a lab in Dark Valley by men in blue outfits. I know they're a clan of mercenaries. What do you know about them?</text>
 	</string>
 	<string id="bar_about_killers_3">
-	    <text>Blue outfits, you say? Hmm. Looks like they placed a hit on you. I can't tell you who or why. I don't know. Maybe you had beef with someone. (start here for your first session on 12/18/26 and don't forget to remove this when you start)</text>
+	    <text>Blue outfits, you say? Hmm. Looks like they placed a hit on you. I can't tell you who or why. I don't know. Maybe you had beef with someone.</text>
 	</string>
 	<string id="bar_about_killers_4">
 	    <text>Well, if I find out anything, I'll let you know.</text>
 	</string>
 
     <string id="bar_before_repair_0">
-	    <text>Hey, uh. can anyone help me out with some gear repairs around here?</text>
+	    <text>Hey, uh. can anyone help me out with some repairs around here? (start here for your first session on 12/19/26 and don't forget to remove this when you start)</text>
 	</string>
 	<string id="bar_before_repair_1">
 	    <text>You ask me. You do realize this zone didn't just start yesterday, right? It's a place like this, you know, not a resort. Weapons do not go here a lot, and therefore, as a rule, every first gun could be in the anomaly and in general not one dozen times broken. It's about physical fatigue of metal, you know?</text>
