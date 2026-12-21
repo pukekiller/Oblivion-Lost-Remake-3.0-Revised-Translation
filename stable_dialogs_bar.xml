@@ -1465,14 +1465,14 @@
 	    <text>You're asking me. You do realize this Zone didn't just start yesterday, right? It's not a resort. Weapons do not go here a lot, and therefore, as a rule, every first gun could have gone through at least twenty different owners. It's about physical fatigue of metal, you know?</text>
 	</string>
 	<string id="bar_before_repair_2">
-	    <text>Can you just tell me who's doing repairs? (start here for your first session on 12/20/26 and don't forget to remove this when you start)</text>
+	    <text>Can you just tell me who's doing repairs?</text>
 	</string>
 	<string id="bar_before_repair_3">
 	    <text>There's a guy up here on the roof of this building. He's a jack of all trades. He's good with technology and science. Anyway, why don't you go see him and talk to him about it?</text>
 	</string>
 
     <string id="bar_before_repair_4">
-	    <text>Not bad, thanks.</text>
+	    <text>Not bad, thanks. (start here for your first session on 12/21/26 and don't forget to remove this when you start)</text>
 	</string>
 
  <string id="bar_about_inmormer_0">
