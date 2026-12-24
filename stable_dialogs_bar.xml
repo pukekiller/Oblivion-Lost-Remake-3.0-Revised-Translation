@@ -1485,7 +1485,7 @@
     <text>How much do they charge? Do you know?</text>
  </string>
  <string id="bar_about_inmormer_3">
-    <text>It's probably a lot. You won't be able to afford it in most circumstances. But if you scrape together the money, the gun will usually come new, and it won't jam as often. (start here for your first session on 12/23/26 and don't forget to remove this when you start)</text>
+    <text>It's probably a lot. You won't be able to afford it in most circumstances. But if you scrape together the money, the gun will usually come new, and it won't jam as often.</text>
  </string>
  <string id="bar_about_inmormer_4">
     <text>Thanks for the advice.</text>
@@ -1494,7 +1494,7 @@
 
 
  <string id="reward_for_dyatel_off_0">
-    <text>Well, the deed is done. The incinerator's off.</text>
+    <text>Well, the deed is done. The Brain Scorcher's off. (start here for your first session on 12/24/26 and don't forget to remove this when you start)</text>
  </string>
  <string id="reward_for_dyatel_off_1">
     <text>Alright, Messer. I can't believe the path to the center of the zone is now open. I can't believe it. It's kind of scary, you know, what's gonna happen to all of us. So what was it like out there? What did you see?</text>
