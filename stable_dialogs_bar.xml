@@ -1512,10 +1512,10 @@
 
  <!--Texts of dialogues with the Informer-->
  <string id="questions_to_informer_0">
-    <text>I'm interested in some information.  (start here for your second session on 12/27/26 and don't forget to remove this when you start)</text>
+    <text>I'm interested in some information.</text>
  </string>
  <string id="questions_to_informer_1">
-    <text>Ask away! I'll answer, but not for free, of course... One answer for 100 rubles.</text>
+    <text>Ask away! I'll answer, but not for free, of course.. One answer is 100 rubles. (start here for your first session on 12/27/26 and don't forget to remove this when you start)</text>
  </string>
  <string id="questions_to_informer_11">
     <text>Where is the Freedom base?</text>
