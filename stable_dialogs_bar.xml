@@ -1527,13 +1527,13 @@
     <text>Tell me about Sin.</text>
  </string>
  <string id="questions_to_informer_14">
-    <text>Where is the Sin base? (start here for your first session on 12/29/26 and don't forget to remove this when you start)</text>
+    <text>Where is the Sin base?</text>
  </string>
  <string id="questions_to_informer_15">
-    <text>Do you know where the Journalist was last seen?</text>
+    <text>Do you know where Journalist was last seen?</text>
  </string>
  <string id="questions_to_informer_16">
-    <text>I'd like to find some decent armor, what can you offer?</text>
+    <text>I'd like to find some decent armor, what can you offer? (start here for your first session on 12/30/26 and don't forget to remove this when you start)</text>
  </string>
  <string id="questions_to_informer_17">
     <text>Who's Journalist?</text>
