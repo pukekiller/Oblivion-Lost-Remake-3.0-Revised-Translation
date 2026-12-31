@@ -1536,10 +1536,10 @@
     <text>I'd like to find some decent armor, what can you offer?</text>
  </string>
  <string id="questions_to_informer_17">
-    <text>Who's Journalist? (start here for your second session on 12/31/26 and don't forget to remove this when you start)</text>
+    <text>Who's Journalist?</text>
  </string>
  <string id="questions_to_informer_999">
-    <text>Give me a hundred and you'll find out.</text>
+    <text>Give me a hundred and you'll find out. (start here for your first session on 12/31/26 and don't forget to remove this when you start)</text>
  </string>
  <string id="questions_to_informer_9991">
     <text>Here you go.</text>
